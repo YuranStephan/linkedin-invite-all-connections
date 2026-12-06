@@ -1,0 +1,71 @@
+{
+  "extName": {
+    "message": "Convidar Todas as Conexões – Páginas do LinkedIn"
+  },
+  "extDescription": {
+    "message": "Marca todas as suas conexões na janela \"Convidar\" da sua página do LinkedIn. Você confere e clica em Convidar."
+  },
+  "popupTitle": {
+    "message": "Convidar Conexões"
+  },
+  "popupHint": {
+    "message": "Abra a janela \"Convidar\" da sua página, na aba Conexões."
+  },
+  "limitLabel": {
+    "message": "Quantas pessoas marcar"
+  },
+  "start": {
+    "message": "Iniciar"
+  },
+  "stop": {
+    "message": "Parar"
+  },
+  "note": {
+    "message": "A extensão só marca as caixas. O envio é você quem faz, clicando em \"Convidar\"."
+  },
+  "statusChecking": {
+    "message": "Verificando a página…"
+  },
+  "statusOpenLinkedIn": {
+    "message": "Abra o LinkedIn nesta aba. Se ele já estava aberto antes de instalar a extensão, recarregue a página (F5)."
+  },
+  "statusNoList": {
+    "message": "Não encontrei a lista. Abra a janela \"Convidar\" na aba Conexões."
+  },
+  "statusReady": {
+    "message": "Pronto para começar."
+  },
+  "statusSelecting": {
+    "message": "Marcando…"
+  },
+  "statusLoadingMore": {
+    "message": "Carregando mais pessoas…"
+  },
+  "statusStopped": {
+    "message": "Parado. $COUNT$ marcadas nesta rodada.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "200"
+      }
+    }
+  },
+  "statusDone": {
+    "message": "Pronto: $COUNT$ marcadas. Confira e clique em \"Convidar\".",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "200"
+      }
+    }
+  },
+  "statusListEnded": {
+    "message": "A lista acabou: $COUNT$ marcadas. Confira e clique em \"Convidar\".",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "200"
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "extName": {
+    "message": "Invite All Connections for LinkedIn Pages"
+  },
+  "extDescription": {
+    "message": "Select all your connections in your LinkedIn Page's \"Invite connections\" dialog. You review and click Invite yourself."
+  },
+  "popupTitle": {
+    "message": "Invite All Connections"
+  },
+  "popupHint": {
+    "message": "Open your Page's \"Invite connections\" dialog on LinkedIn."
+  },
+  "limitLabel": {
+    "message": "How many people to select"
+  },
+  "start": {
+    "message": "Start"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "note": {
+    "message": "The extension only ticks the boxes. You send the invitations by clicking \"Invite\"."
+  },
+  "statusChecking": {
+    "message": "Checking the page…"
+  },
+  "statusOpenLinkedIn": {
+    "message": "Open LinkedIn in this tab. If it was already open before you installed the extension, reload the page (F5)."
+  },
+  "statusNoList": {
+    "message": "Couldn't find the list. Open the \"Invite connections\" dialog on your Page."
+  },
+  "statusReady": {
+    "message": "Ready to start."
+  },
+  "statusSelecting": {
+    "message": "Selecting…"
+  },
+  "statusLoadingMore": {
+    "message": "Loading more people…"
+  },
+  "statusStopped": {
+    "message": "Stopped. $COUNT$ selected in this run.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "200"
+      }
+    }
+  },
+  "statusDone": {
+    "message": "Done: $COUNT$ selected. Review them and click \"Invite\".",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "200"
+      }
+    }
+  },
+  "statusListEnded": {
+    "message": "The list ended: $COUNT$ selected. Review them and click \"Invite\".",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "200"
+      }
+    }
+  }
+}

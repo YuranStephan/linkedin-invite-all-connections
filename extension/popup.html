@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon.svg" alt="" width="22" height="22">
+    <h1 data-i18n="popupTitle"></h1>
+  </header>
+
+  <p class="hint" data-i18n="popupHint"></p>
+
+  <label for="limit" data-i18n="limitLabel"></label>
+  <div class="row">
+    <input id="limit" type="number" min="1" max="1000" step="10" value="200">
+    <button id="start" data-i18n="start"></button>
+    <button id="stop" class="secondary" data-i18n="stop" hidden></button>
+  </div>
+
+  <div class="bar"><div id="progress"></div></div>
+  <p id="counter">0 / 0</p>
+  <p id="message"></p>
+
+  <p class="note" data-i18n="note"></p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

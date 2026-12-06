@@ -1,8 +1,8 @@
-# Fluxora Growth: invite all LinkedIn connections to follow your Page
+# Invite All Connections for LinkedIn Pages
 
-**A Firefox extension that selects your connections for you in LinkedIn's "Invite connections to follow" dialog, loading more people as it goes.** You choose how many, watch the progress, and then review the list and click **Invite** yourself.
+**A browser extension for Chrome, Edge and Firefox that selects your connections for you in the "Invite connections" dialog of your LinkedIn Company Page, loading more people as it goes.** You choose how many, watch the progress, and then review the list and click **Invite** yourself.
 
-Inviting connections to follow a LinkedIn Company Page means ticking hundreds of boxes one by one. This extension ticks them for you, so growing a Page's followers takes a minute instead of an hour.
+Inviting connections to follow a LinkedIn Page means ticking hundreds of boxes one by one. This extension ticks them for you, so growing a Page's followers takes a minute instead of an hour.
 
 *Português abaixo ↓*
 
@@ -14,30 +14,48 @@ Inviting connections to follow a LinkedIn Company Page means ticking hundreds of
 - Progress bar, live counter and a **Stop** button.
 - Short random pauses between clicks, so the page keeps up.
 - Remembers the last number you used.
-- Works with LinkedIn in **English** and **Portuguese**. The extension's interface is in Portuguese.
+- Interface in **English** and **Portuguese**, following your browser's language. Works with LinkedIn in English and Portuguese.
+- One codebase, Manifest V3, for **Chrome, Edge, Brave, Opera and Firefox**.
 
-## Install (Firefox)
+## Install
 
-1. Download this repository (**Code → Download ZIP**) and unzip it, or `git clone` it.
-2. Open `about:debugging#/runtime/this-firefox`.
-3. Click **Load Temporary Add-on…** and select [`manifest.json`](manifest.json).
+Download this repository (**Code → Download ZIP**) and unzip it, or `git clone` it. The extension is in the [`extension`](extension) folder.
 
-A temporary add-on is removed when Firefox closes. For a permanent install, sign it through [addons.mozilla.org](https://addons.mozilla.org/developers/) (`npx web-ext build` builds the package).
+**Chrome, Edge, Brave, Opera**
 
-Requires Firefox 142 or newer.
+1. Open `chrome://extensions` (or `edge://extensions`).
+2. Turn on **Developer mode**.
+3. Click **Load unpacked** and select the `extension` folder.
+
+**Firefox** (version 142 or newer)
+
+1. Open `about:debugging#/runtime/this-firefox`.
+2. Click **Load Temporary Add-on…** and select `extension/manifest.json`.
+
+A temporary add-on is removed when Firefox closes. For a permanent install, sign it through [addons.mozilla.org](https://addons.mozilla.org/developers/); `npx web-ext build --source-dir extension` builds the package.
 
 ## How to use
 
-1. On LinkedIn, open your Page as an admin and go to the **Invite connections** dialog.
+1. On LinkedIn, open your Page as an admin and open the **Invite connections** dialog.
 2. Click the extension icon.
-3. Enter how many people to select and click **Iniciar** (Start).
+3. Enter how many people to select and click **Start**.
 4. When it finishes, check the list and click **Invite** on LinkedIn.
 
 LinkedIn limits how many invitations a Page can send each month. Set the number to the credits you have left.
 
+## Project structure
+
+| File | Role |
+| --- | --- |
+| [`extension/content.js`](extension/content.js) | Runs on linkedin.com, finds the checkboxes, ticks them and loads more |
+| [`extension/popup.html`](extension/popup.html), [`popup.js`](extension/popup.js) | The window you open from the toolbar: number, Start/Stop, progress |
+| [`extension/_locales`](extension/_locales) | Interface text in English and Portuguese |
+
+Plain JavaScript, no dependencies and no build step.
+
 ## Privacy
 
-The extension collects nothing and makes no network requests. It runs only on `linkedin.com`, and only reads and ticks the checkboxes in the invite dialog. Permission: `activeTab`.
+The extension collects nothing and makes no network requests. It runs only on `linkedin.com`, and only reads and ticks the checkboxes in the invite dialog. Permissions: `activeTab` and access to `www.linkedin.com`.
 
 ## Disclaimer
 
@@ -51,7 +69,7 @@ Use it responsibly and within [LinkedIn's User Agreement](https://www.linkedin.c
 
 ## Português
 
-**Extensão para Firefox que marca automaticamente as suas conexões na janela "Convidar para seguir a página" do LinkedIn**, carregando mais pessoas à medida que avança. Você escolhe quantas, acompanha o progresso e no fim confere a lista e clica em **Convidar**.
+**Extensão para Chrome, Edge e Firefox que marca automaticamente as suas conexões na janela "Convidar" da sua página do LinkedIn**, carregando mais pessoas à medida que avança. Você escolhe quantas, acompanha o progresso e no fim confere a lista e clica em **Convidar**.
 
 **O que faz**
 
@@ -59,9 +77,11 @@ Use it responsibly and within [LinkedIn's User Agreement](https://www.linkedin.c
 - Clica em "Exibir mais resultados" sozinha para carregar mais pessoas.
 - Não envia nada: só marca as caixas. O clique em **Convidar** é sempre seu.
 - Barra de progresso, contador e botão **Parar**.
-- Pausas curtas e aleatórias entre cliques.
+- Interface em português ou inglês, conforme a língua do browser.
 
-**Instalar:** abra `about:debugging#/runtime/this-firefox`, clique em **Carregar extensão temporária…** e escolha o `manifest.json`.
+**Instalar no Chrome ou Edge:** abra `chrome://extensions`, ligue o **Modo de programador**, clique em **Carregar sem compactação** e escolha a pasta `extension`.
+
+**Instalar no Firefox:** abra `about:debugging#/runtime/this-firefox`, clique em **Carregar extensão temporária…** e escolha `extension/manifest.json`.
 
 **Usar:** abra a janela **Convidar** da sua página (aba Conexões), clique no ícone da extensão, escolha o número e clique em **Iniciar**.
 
