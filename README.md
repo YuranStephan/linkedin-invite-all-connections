@@ -55,11 +55,22 @@ Plain JavaScript, no dependencies and no build step.
 
 ## Privacy
 
+Full policy: [PRIVACY.md](PRIVACY.md).
+
 The extension collects nothing and makes no network requests. It runs only on `linkedin.com`, and only reads and ticks the checkboxes in the invite dialog. Permissions: `activeTab` and access to `www.linkedin.com`.
 
 ## Disclaimer
 
 Use it responsibly and within [LinkedIn's User Agreement](https://www.linkedin.com/legal/user-agreement). Not affiliated with or endorsed by LinkedIn.
+
+## Author
+
+Made by **Yuran Stefan Magodine** in Mozambique.
+
+- GitHub: [@YuranStephan](https://github.com/YuranStephan)
+- LinkedIn: [Yuran Stefan Magodine](https://www.linkedin.com/in/yuranstefan)
+
+If this extension saves you time, a ⭐ on the repository helps other people find it.
 
 ## License
 
